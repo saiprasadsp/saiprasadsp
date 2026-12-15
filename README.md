@@ -27,8 +27,22 @@ Driven by a lifelong passion for technology and understanding how systems work u
 
 **Development & Infra**
 
-![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/JAVASCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+
+**Development & Infra**
+
+![kali Linux](https://img.shields.io/badge/kali+Linux-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![BURPSUITE](https://img.shields.io/badge/BURPSUITE-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![METASPLOIT](https://img.shields.io/badge/METASPLOIT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+
+
