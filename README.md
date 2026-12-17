@@ -89,14 +89,15 @@ StackSherpa brings together full-stack engineering and practical troubleshooting
 - **AI integration:** Optional OpenAI integration.
 - **Purpose:** Upload and investigate application, system and security-related logs.
 
-[View StackSherpa repository](REPLACE_WITH_STACKSHERPA_REPOSITORY_URL)
+[View StackSherpa repository](https://github.com/saiprasadsp/stacksherpa)
 
 ## Other Full Stack Projects
 
 <!-- Add the two existing project names, short factual descriptions, technology stacks and repository URLs here. Keep this section grounded in the actual repositories. -->
 
-- **Project 2:** Add the verified project name, a one- or two-line description, technologies and repository URL.
-- **Project 3:** Add the verified project name, a one- or two-line description, technologies and repository URL.
+- **Project 2:** Dealer-Manufacturer Bridge Platform, A powerful platform that connects dealers with manufacturers, offering access to lucrative incentives and driving business development. With a robust set of features, it empowers dealers to streamline operations and boost growth..
+- **Project 3:** Dynamic Car Sales Platform, A dynamic application that enables dealers to efficiently close car and product sales. Its interactive interface improves customer education and leads to faster sales, better profit margins (PVR), and increased satisfaction.
+- - **Project 4:** Deposition Status Tracker, A specialized software built to improve business decision-making by tracking and visualizing deposition statuses. The tool processes application logs and helps users gain actionable insights from historical and real-time data..
 
 ## Security Labs & Research
 
