@@ -1,7 +1,7 @@
 <!--
 GITHUB PROFILE README
 Before publishing:
-1. Replace YOUR_GITHUB_USERNAME in the GitHub statistics image URLs.
+1. Replace saiprasadsp in the GitHub statistics image URLs.
 2. Replace the LinkedIn, email, portfolio and repository URL placeholders below.
 3. Add the verified names, descriptions and URLs for your other two full-stack projects.
 4. Add the exact URLs for your three CTF writeups.
@@ -19,7 +19,7 @@ Do not publish placeholder links as if they were real destinations.
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/saiprasadsp">
     <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Application%20Security-00C896?style=for-the-badge" alt="Application Security" />
@@ -118,28 +118,28 @@ I use practical labs and controlled environments to strengthen my understanding 
 
 ## GitHub Statistics
 
-<!-- Replace YOUR_GITHUB_USERNAME in each URL with your exact GitHub username. -->
+<!-- Replace saiprasadsp in each URL with your exact GitHub username. -->
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DE3A3&icon_color=2DE3A3&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DE3A3&text_color=C9D1D9" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saiprasadsp&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DE3A3&icon_color=2DE3A3&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saiprasadsp&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DE3A3&text_color=C9D1D9" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=2DE3A3&fire=2DE3A3&currStreakLabel=2DE3A3&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saiprasadsp&hide_border=true&background=0D1117&ring=2DE3A3&fire=2DE3A3&currStreakLabel=2DE3A3&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=2DE3A3&point=00B8D9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saiprasadsp&bg_color=0D1117&color=C9D1D9&line=2DE3A3&point=00B8D9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 </p>
 
 ## Connect
 
 <p>
   <!-- Replace placeholders with your real public links before publishing. -->
-  <a href="REPLACE_WITH_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="REPLACE_WITH_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:REPLACE_WITH_PUBLIC_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/sai-prasad-bb083215a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://saiprasadsp.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:saiprasad.spsp90@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center"><sub>Build thoughtfully. Test responsibly. Secure by design.</sub></p>
