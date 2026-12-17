@@ -1,48 +1,145 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF41&width=600&lines=Building+modern+architectures+to+learn+how+to+break+them" alt="Typing SVG" />
-</h1>
+<!--
+GITHUB PROFILE README
+Before publishing:
+1. Replace YOUR_GITHUB_USERNAME in the GitHub statistics image URLs.
+2. Replace the LinkedIn, email, portfolio and repository URL placeholders below.
+3. Add the verified names, descriptions and URLs for your other two full-stack projects.
+4. Add the exact URLs for your three CTF writeups.
+Do not publish placeholder links as if they were real destinations.
+-->
 
-### 🇬🇧 English
+<div align="center">
+  <img src="assets/profile-banner.png" alt="Application Security | Full Stack Engineering - Build, Test, Secure" width="100%" />
+</div>
 
-Hi, I'm **Sai Prasad** (`saiprasadsp`) – a **Full-Stack Engineer** actively transitioning into **Red Teaming and Penetration Testing**.
+<h1 align="center">Hi, I'm a Full Stack Engineer focused on Application Security</h1>
 
-Driven by a lifelong passion for technology and understanding how systems work under the hood since early youth, I bring nearly 2 years of commercial experience leading full-stack development (React.js, MySQL, Python) and AI integrations. Approaching security with a builder's perspective-knowing how modern web architectures, databases, and AI systems are engineered-makes me far more effective at finding ways to break them.
+<p align="center">
+  <strong>Build secure applications. Test assumptions. Understand how systems fail.</strong>
+</p>
 
-#### 🛡️ Offensive Security & Focus Areas
-- **Red Teaming & Pentesting:** vulnerability research, web app security, offensive tooling.
-- **Hands-on Practice:** active CTF player solving challenges on **TryHackMe**, **MetaCTF**,**PicoCTF**.
-- **AI & Security:** Exploring the intersection of AI-driven applications and offensive security.
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Application%20Security-00C896?style=for-the-badge" alt="Application Security" />
+  <img src="https://img.shields.io/badge/Background-Full%20Stack%20Engineering-0EA5E9?style=for-the-badge" alt="Full Stack Engineering" />
+</p>
 
-#### 🛠️ Tech Stack & Background
-- **Languages:** JavaScript, Python, SQL
-- **Web & Backend:** React, Node.js, REST APIs
-- **Database&Infra:** MySQL, Docker, Linux
-- **Offensive Tools:** Burp Suite, Nmap, Metasploit, Gobuster / ffuf, SQLMap, Wireshark, Hydra
-- **Role & Leadership:** System architecture, technical product strategy, and end-to-end project delivery.
-- **Languages spoken:** English
+## About Me
 
----
+I'm a software developer with **3+ years of full-stack development experience**, currently focusing on **Application Security and offensive security practices**.
 
-## 🛠️ Tech Stack
+My development background helps me understand how applications are designed, how APIs and services interact, and where implementation weaknesses can introduce security risks. I'm building on that foundation through hands-on web application security testing, API testing, security labs, CTF challenges and authorized bug bounty research.
 
-**Development & Infra**
+- **Primary focus:** Application Security, Web Application Security and API Security.
+- **Engineering background:** React, Redux, JavaScript, TypeScript, Python, C#, ASP.NET, SQL and REST APIs.
+- **Security practice:** OWASP concepts, Burp Suite, web/API testing and vulnerability research.
+- **Hands-on learning:** TryHackMe, Advent of Cyber, CTF challenges and writeups.
+- **Current research:** Testing live, in-scope bug bounty programs with authorization.
 
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/JAVASCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+## Technical Focus
 
+### Application Security
 
-**Development & Infra**
+<p>
+  <img src="https://img.shields.io/badge/Web_Application_Security-111827?style=flat-square&logo=owasp&logoColor=white" alt="Web Application Security" />
+  <img src="https://img.shields.io/badge/API_Security-111827?style=flat-square&logo=fastapi&logoColor=white" alt="API Security" />
+  <img src="https://img.shields.io/badge/OWASP-111827?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Burp_Suite-111827?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Bug_Bounty_Research-111827?style=flat-square&logo=hackthebox&logoColor=white" alt="Bug bounty research" />
+</p>
 
-![kali Linux](https://img.shields.io/badge/kali+Linux-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![BURPSUITE](https://img.shields.io/badge/BURPSUITE-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![METASPLOIT](https://img.shields.io/badge/METASPLOIT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+### Development
 
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=sharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/REST_APIs-111827?style=flat-square&logo=postman&logoColor=white" alt="REST APIs" />
+</p>
 
+### Tools & Infrastructure
 
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+## Featured Engineering Project
+
+### StackSherpa
+
+**An AI-assisted log analysis and troubleshooting application.**
+
+StackSherpa brings together full-stack engineering and practical troubleshooting workflows. It is designed to ingest real log files and help investigate issues through a retrieval-augmented generation (RAG) workflow.
+
+- **Frontend:** React / Vite.
+- **Backend:** Python and FastAPI.
+- **RAG & storage:** ChromaDB.
+- **Deployment:** Docker.
+- **AI integration:** Optional OpenAI integration.
+- **Purpose:** Upload and investigate application, system and security-related logs.
+
+[View StackSherpa repository](REPLACE_WITH_STACKSHERPA_REPOSITORY_URL)
+
+## Other Full Stack Projects
+
+<!-- Add the two existing project names, short factual descriptions, technology stacks and repository URLs here. Keep this section grounded in the actual repositories. -->
+
+- **Project 2:** Add the verified project name, a one- or two-line description, technologies and repository URL.
+- **Project 3:** Add the verified project name, a one- or two-line description, technologies and repository URL.
+
+## Security Labs & Research
+
+I use practical labs and controlled environments to strengthen my understanding of application behavior, attack surfaces and defensive considerations.
+
+- **Web application security:** Hands-on testing and study of common web application weaknesses.
+- **API security:** Testing API behavior, authorization boundaries, input handling and data exposure.
+- **Security learning:** TryHackMe and Advent of Cyber.
+- **CTF practice:** Challenge-based learning with technical writeups.
+- **Bug bounty research:** Testing live, in-scope programs under their published rules and authorization requirements.
+
+### CTF Writeups
+
+<!-- Add the exact titles and URLs of the three existing CTF writeups here. Do not substitute sample challenge names or guessed paths. -->
+
+- Add verified CTF writeup 1.
+- Add verified CTF writeup 2.
+- Add verified CTF writeup 3.
+
+## GitHub Statistics
+
+<!-- Replace YOUR_GITHUB_USERNAME in each URL with your exact GitHub username. -->
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DE3A3&icon_color=2DE3A3&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DE3A3&text_color=C9D1D9" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=2DE3A3&fire=2DE3A3&currStreakLabel=2DE3A3&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=2DE3A3&point=00B8D9&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
+
+## Connect
+
+<p>
+  <!-- Replace placeholders with your real public links before publishing. -->
+  <a href="REPLACE_WITH_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="REPLACE_WITH_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:REPLACE_WITH_PUBLIC_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center"><sub>Build thoughtfully. Test responsibly. Secure by design.</sub></p>
