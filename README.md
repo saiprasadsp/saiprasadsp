@@ -33,9 +33,9 @@ I'm a software developer with **3+ years of full-stack development experience**,
 My development background helps me understand how applications are designed, how APIs and services interact, and where implementation weaknesses can introduce security risks. I'm building on that foundation through hands-on web application security testing, API testing, security labs, CTF challenges and authorized bug bounty research.
 
 - **Primary focus:** Application Security, Web Application Security and API Security.
-- **Engineering background:** React, Redux, JavaScript, TypeScript, Python, C#, ASP.NET, SQL and REST APIs.
+- **Engineering background:** React, Redux, JavaScript, TypeScript, Python, SQL and REST APIs.
 - **Security practice:** OWASP concepts, Burp Suite, web/API testing and vulnerability research.
-- **Hands-on learning:** TryHackMe, Advent of Cyber, CTF challenges and writeups.
+- **Hands-on learning:** TryHackMe, Port Swigger, MetaCTF, Advent of Cyber, CTF challenges and writeups.
 - **Current research:** Testing live, in-scope bug bounty programs with authorization.
 
 ## Technical Focus
