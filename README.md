@@ -97,7 +97,7 @@ StackSherpa brings together full-stack engineering and practical troubleshooting
 
 - **Project 2:** Dealer-Manufacturer Bridge Platform, A powerful platform that connects dealers with manufacturers, offering access to lucrative incentives and driving business development. With a robust set of features, it empowers dealers to streamline operations and boost growth..
 - **Project 3:** Dynamic Car Sales Platform, A dynamic application that enables dealers to efficiently close car and product sales. Its interactive interface improves customer education and leads to faster sales, better profit margins (PVR), and increased satisfaction.
-- - **Project 4:** Deposition Status Tracker, A specialized software built to improve business decision-making by tracking and visualizing deposition statuses. The tool processes application logs and helps users gain actionable insights from historical and real-time data..
+- **Project 4:** Deposition Status Tracker, A specialized software built to improve business decision-making by tracking and visualizing deposition statuses. The tool processes application logs and helps users gain actionable insights from historical and real-time data..
 
 ## Security Labs & Research
 
